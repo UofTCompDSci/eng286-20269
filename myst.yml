@@ -120,6 +120,10 @@ project:
       children:
         - file: week10/lecture/W10_notes.ipynb
           title: Lecture Notes
+    - title: Week 11
+      children:
+        - file: week11/lecture/W11_notes.ipynb
+          title: Lecture Notes
 site:
   template: book-theme
   title: ENG 286 Fall 2026
