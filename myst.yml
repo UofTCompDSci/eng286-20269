@@ -124,6 +124,8 @@ project:
       children:
         - file: week11/lecture/W11_notes.ipynb
           title: Lecture Notes
+        - file: week11/lecture/W11_data_prep.ipynb
+          title: Data Cleaning Notebook
 site:
   template: book-theme
   title: ENG 286 Fall 2026
